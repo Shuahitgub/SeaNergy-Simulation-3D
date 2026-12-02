@@ -1,6 +1,6 @@
 # SeaNergy Lamp — Interactive 3D Model
 
-An interactive 3D model and simulation of **SeaNergy**, a seawater electrochemical energy-powered LED lamp prototype.
+An interactive 3D model and simulation of **SeaNergy**, a seawater electrochemical energy-powered LED lamp prototype. 
 
 **Open the live model:** the `index.html` page of this repository (published with GitHub Pages).
 
